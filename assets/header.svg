@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Rehan SV, Computer Science and Engineering, Amrita Vishwa Vidyapeetham">
+  <title>Rehan SV</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="1" stop-color="#06101A"/>
+    </linearGradient>
+    <radialGradient id="mint">
+      <stop offset="0" stop-color="#7DD3FC" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aqua">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet">
+      <stop offset="0" stop-color="#BAE6FD" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#E0F2FE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E0F2FE"/>
+      <stop offset="0.5" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7DD3FC" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7DD3FC"/>
+      <stop offset="0.75" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="3.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7DD3FC" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#E0F2FE" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/>
+    </pattern>
+    <radialGradient id="fade" cx="0.5" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="340" fill="url(#fade)"/>
+    </mask>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="38"/>
+    </filter>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card">
+      <rect width="1200" height="340" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+
+    <!-- Aurora -->
+    <g filter="url(#blur)">
+      <circle cx="210" cy="80" r="190" fill="url(#mint)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;70 40;0 0" dur="16s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1000" cy="270" r="210" fill="url(#aqua)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-80 -30;0 0" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="760" cy="30" r="160" fill="url(#violet)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-50 50;0 0" dur="20s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="380" cy="320" r="150" fill="url(#aqua)" opacity="0.6">
+        <animateTransform attributeName="transform" type="translate" values="0 0;60 -20;0 0" dur="22s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <rect width="1200" height="340" fill="url(#grid)" mask="url(#gridMask)"/>
+
+    <!-- Twinkling stars -->
+    <g fill="#E0F2FE">
+      <circle cx="96" cy="58" r="1.6"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite"/></circle>
+      <circle cx="248" cy="232" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="4.1s" repeatCount="indefinite"/></circle>
+      <circle cx="402" cy="44" r="1.4"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.7s" repeatCount="indefinite"/></circle>
+      <circle cx="530" cy="300" r="1.1"><animate attributeName="opacity" values="1;0.3;1" dur="3.6s" repeatCount="indefinite"/></circle>
+      <circle cx="688" cy="70" r="1.5"><animate attributeName="opacity" values="0.2;1;0.2" dur="4.4s" repeatCount="indefinite"/></circle>
+      <circle cx="842" cy="38" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="958" cy="120" r="1.6"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.8s" repeatCount="indefinite"/></circle>
+      <circle cx="1110" cy="64" r="1.3"><animate attributeName="opacity" values="1;0.25;1" dur="2.9s" repeatCount="indefinite"/></circle>
+      <circle cx="1132" cy="290" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="4.6s" repeatCount="indefinite"/></circle>
+      <circle cx="64" cy="286" r="1.3"><animate attributeName="opacity" values="1;0.3;1" dur="3.4s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Name -->
+    <text x="600" y="146" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-1.5" fill="url(#name)" filter="url(#glow)">Rehan SV</text>
+    <text x="600" y="194" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" fill="#BAE6FD" fill-opacity="0.92">Computer Science and Engineering · Amrita Vishwa Vidyapeetham</text>
+
+    <!-- Animated beam -->
+    <rect x="440" y="216" width="320" height="3" rx="1.5" fill="#7DD3FC" fill-opacity="0.07"/>
+    <rect x="440" y="216" width="320" height="3" rx="1.5" fill="url(#beam)"/>
+
+    <!-- Focus chips -->
+    <g font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">
+      <g>
+        <rect x="158" y="248" width="206" height="36" rx="18" fill="#7DD3FC" fill-opacity="0.07" stroke="#7DD3FC" stroke-opacity="0.45"/>
+        <text x="261" y="271" fill="#E0F2FE">Software Engineering</text>
+      </g>
+      <g>
+        <rect x="378" y="248" width="210" height="36" rx="18" fill="#38BDF8" fill-opacity="0.07" stroke="#38BDF8" stroke-opacity="0.45"/>
+        <text x="483" y="271" fill="#E0F2FE">Artificial Intelligence</text>
+      </g>
+      <g>
+        <rect x="602" y="248" width="205" height="36" rx="18" fill="#7DD3FC" fill-opacity="0.07" stroke="#7DD3FC" stroke-opacity="0.45"/>
+        <text x="704.5" y="271" fill="#E0F2FE">Network Intelligence</text>
+      </g>
+      <g>
+        <rect x="821" y="248" width="220" height="36" rx="18" fill="#E0F2FE" fill-opacity="0.1" stroke="#BAE6FD" stroke-opacity="0.5"/>
+        <text x="931" y="271" fill="#E0F2FE">Embedded Systems &amp; IoT</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="25.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>
