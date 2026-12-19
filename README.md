@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/rehan-sv/"><img src="https://img.shields.io/badge/LinkedIn-Rehan_SV-dc2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0d0d" alt="LinkedIn" /></a>
   <a href="mailto:rehansv1@gmail.com"><img src="https://img.shields.io/badge/Email-rehansv1%40gmail.com-dc2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0d0d" alt="Email" /></a>
+  <a href="https://www.instagram.com/_rehan_sv/"><img src="https://img.shields.io/badge/Instagram-%40__rehan__sv-dc2626?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d0d0d" alt="Instagram @_rehan_sv" /></a>
   <a href="https://github.com/Rehan-sv?tab=followers"><img src="https://img.shields.io/github/followers/Rehan-sv?style=for-the-badge&logo=github&label=Followers&color=dc2626&labelColor=0d0d0d" alt="GitHub followers" /></a>
   <img src="https://img.shields.io/badge/Open_to-Internships-ff2e2e?style=for-the-badge&labelColor=0d0d0d" alt="Open to internships" />
 </p>
@@ -94,7 +95,7 @@ I'm a **Computer Science and Engineering** undergraduate at **Amrita Vishwa Vidy
 
 ## Let's connect
 
-I'm happy to discuss internships, projects and research. The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/rehan-sv/) or [email](mailto:rehansv1@gmail.com).
+I'm happy to discuss internships, projects and research. The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/rehan-sv/) or [email](mailto:rehansv1@gmail.com). You can also find me on [Instagram](https://www.instagram.com/_rehan_sv/).
 
 <p align="center"><i>Learning continuously. Building consistently. Exploring technology.</i></p>
 
