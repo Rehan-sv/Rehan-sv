@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=680&lines=Aspiring+Software+Engineer;Artificial+Intelligence+%C2%B7+Network+Intelligence;Embedded+Systems+and+IoT;Turning+ideas+into+working+systems" alt="Aspiring Software Engineer. Artificial Intelligence, Network Intelligence, Embedded Systems and IoT." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=680&lines=Aspiring+Software+Engineer;Artificial+Intelligence+%C2%B7+Network+Intelligence;Embedded+Systems+and+IoT" alt="Aspiring Software Engineer. Artificial Intelligence, Network Intelligence, Embedded Systems and IoT." />
 </p>
 
 <p align="center">
@@ -17,34 +17,34 @@
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## 🧑‍💻 About me
+## About me
 
-I'm a **Computer Science and Engineering** undergraduate at **Amrita Vishwa Vidyapeetham** with a strong interest in software engineering, artificial intelligence and emerging technologies. I enjoy solving problems end to end, from algorithms and data structures to hardware, networks and user-facing applications.
+I'm a Computer Science and Engineering student at Amrita Vishwa Vidyapeetham. Most of what I build sits between software and hardware: web dashboards, small embedded devices and the code that connects them. These days I'm mostly working on AI, networking and getting better at data structures and algorithms.
 
-- **Currently:** pursuing a B.Tech in Computer Science and Engineering
-- **Focus areas:** software engineering, artificial intelligence and network intelligence
-- **Also exploring:** embedded systems, IoT and full-stack web development
-- **Practising:** data structures and algorithms on a regular basis
-- **Open to:** internships, research opportunities and technical collaborations
+- Studying for a B.Tech in Computer Science and Engineering
+- Interested in AI, networking and how systems communicate
+- Building with microcontrollers and sensors on the side
+- Solving DSA problems most weeks
+- Looking for internships and people to build things with
 
-## 🎯 Areas of interest
+## Areas of interest
 
 <table>
   <tr>
-    <td align="center" width="33%">💻<br /><b>Software Engineering</b><br /><sub>Clean, maintainable and well-tested systems</sub></td>
-    <td align="center" width="33%">🤖<br /><b>Artificial Intelligence</b><br /><sub>Machine learning and computer vision</sub></td>
-    <td align="center" width="33%">🛰️<br /><b>Network Intelligence</b><br /><sub>Network analysis and infrastructure insight</sub></td>
+    <td align="center" width="33%"><b>Software Engineering</b><br /><sub>Code that is easy to read and maintain</sub></td>
+    <td align="center" width="33%"><b>Artificial Intelligence</b><br /><sub>Machine learning and computer vision</sub></td>
+    <td align="center" width="33%"><b>Network Intelligence</b><br /><sub>Making sense of IP, domain and network data</sub></td>
   </tr>
   <tr>
-    <td align="center">🧠<br /><b>Data Structures &amp; Algorithms</b><br /><sub>Efficient problem solving</sub></td>
-    <td align="center">🔌<br /><b>Embedded Systems &amp; IoT</b><br /><sub>Sensors, microcontrollers and devices</sub></td>
-    <td align="center">🌐<br /><b>Web Development</b><br /><sub>Responsive, full-stack applications</sub></td>
+    <td align="center"><b>Data Structures &amp; Algorithms</b><br /><sub>Regular problem-solving practice</sub></td>
+    <td align="center"><b>Embedded Systems &amp; IoT</b><br /><sub>Microcontrollers, sensors and small devices</sub></td>
+    <td align="center"><b>Web Development</b><br /><sub>Responsive front ends and simple back ends</sub></td>
   </tr>
 </table>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## 🧰 Tech stack
+## Tech stack
 
 <table>
   <tr>
@@ -75,7 +75,7 @@ I'm a **Computer Science and Engineering** undergraduate at **Amrita Vishwa Vidy
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## 📈 GitHub activity
+## GitHub activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Rehan-sv&show_icons=true&rank_icon=github&bg_color=35,000000,0B1A2A&title_color=7DD3FC&text_color=E0F2FE&icon_color=38BDF8&ring_color=7DD3FC&border_color=1E293B" alt="Rehan's GitHub stats" height="170" />
@@ -91,13 +91,13 @@ I'm a **Computer Science and Engineering** undergraduate at **Amrita Vishwa Vidy
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## 🎓 Education
+## Education
 
 **Amrita Vishwa Vidyapeetham**: Bachelor of Technology, Computer Science and Engineering
 
-## 🤝 Let's connect
+## Contact
 
-I'm happy to discuss internships, projects and research. The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/rehan-sv/) or [email](mailto:rehansv1@gmail.com). You can also find me on [Instagram](https://www.instagram.com/_rehan_sv/).
+If you'd like to talk about an internship, a project or something I've built, message me on [LinkedIn](https://www.linkedin.com/in/rehan-sv/) or send an [email](mailto:rehansv1@gmail.com). I'm also on [Instagram](https://www.instagram.com/_rehan_sv/).
 
 <!-- Footer -->
 <p align="center">
