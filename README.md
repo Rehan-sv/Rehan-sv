@@ -55,7 +55,7 @@ I'm a Computer Science and Engineering student at Amrita Vishwa Vidyapeetham. I 
       <sub>JavaScript · three.js</sub>
     </td>
     <td valign="top">
-      <a href="https://github.com/Rehan-sv/Syncdocs-Collaborative-Editor"><img src="https://raw.githubusercontent.com/Rehan-sv/Syncdocs-Collaborative-Editor/main/docs/home.png" alt="The SyncDocs home page" width="100%" /></a>
+      <a href="https://github.com/Rehan-sv/Syncdocs-Collaborative-Editor"><img src="https://raw.githubusercontent.com/Rehan-sv/Syncdocs-Collaborative-Editor/main/docs/sequence.png" alt="A sequence diagram in SyncDocs" width="100%" /></a>
       <h3>SyncDocs</h3>
       Draw UML diagrams, write documents and edit code together, live. Built by a team of three.<br /><br />
       <a href="https://rehan-sv.github.io/Syncdocs-Collaborative-Editor/"><b>See the tour</b></a> · <a href="https://github.com/Rehan-sv/Syncdocs-Collaborative-Editor">Code</a><br />
