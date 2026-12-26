@@ -19,28 +19,56 @@
 
 ## About me
 
-I'm a Computer Science and Engineering student at Amrita Vishwa Vidyapeetham. Most of what I build sits between software and hardware: web dashboards, small embedded devices and the code that connects them. These days I'm mostly working on AI, networking and getting better at data structures and algorithms.
+I'm a Computer Science and Engineering student at Amrita Vishwa Vidyapeetham. I build tools that solve a real problem and that anyone can open and use: research checkers that run in the browser, live collaboration software, network dashboards and small embedded devices.
 
-- Studying for a B.Tech in Computer Science and Engineering
-- Interested in AI, networking and how systems communicate
-- Building with microcontrollers and sensors on the side
-- Solving DSA problems most weeks
-- Looking for internships and people to build things with
+- **Right now:** free tools that help researchers catch mistakes in published statistics
+- **Also working on:** AI, networking, and data structures and algorithms
+- **Looking for:** internships, research projects and people to build with
 
-## Areas of interest
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+## Featured projects
 
 <table>
   <tr>
-    <td align="center" width="33%"><b>Software Engineering</b><br /><sub>Code that is easy to read and maintain</sub></td>
-    <td align="center" width="33%"><b>Artificial Intelligence</b><br /><sub>Machine learning and computer vision</sub></td>
-    <td align="center" width="33%"><b>Network Intelligence</b><br /><sub>Making sense of IP, domain and network data</sub></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rehan-sv/statcheck-browser"><img src="https://raw.githubusercontent.com/Rehan-sv/statcheck-browser/main/docs/screenshot.png" alt="statcheck-browser checking the statistics in a paper" width="100%" /></a>
+      <h3>statcheck-browser</h3>
+      Checks the p-values in a research paper. Drop in a PDF or Word file and the R package statcheck runs in your browser, so the paper never leaves your computer.<br /><br />
+      <a href="https://rehan-sv.github.io/statcheck-browser/"><b>Open it</b></a> · <a href="https://github.com/Rehan-sv/statcheck-browser">Code</a><br />
+      <sub>JavaScript · R · WebAssembly</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rehan-sv/sesleuth"><img src="https://raw.githubusercontent.com/Rehan-sv/sesleuth/main/docs/forest.svg" alt="sesleuth forest plot showing flagged studies before and after correction" width="100%" /></a>
+      <h3>sesleuth</h3>
+      Finds standard errors typed in as standard deviations in a meta-analysis, a small mistake that can change the answer.<br /><br />
+      <a href="https://rehan-sv.github.io/sesleuth/"><b>Open it</b></a> · <a href="https://github.com/Rehan-sv/sesleuth">Code</a><br />
+      <sub>Python · Bayesian statistics</sub>
+    </td>
   </tr>
   <tr>
-    <td align="center"><b>Data Structures &amp; Algorithms</b><br /><sub>Regular problem-solving practice</sub></td>
-    <td align="center"><b>Embedded Systems &amp; IoT</b><br /><sub>Microcontrollers, sensors and small devices</sub></td>
-    <td align="center"><b>Web Development</b><br /><sub>Responsive front ends and simple back ends</sub></td>
+    <td valign="top">
+      <a href="https://github.com/Rehan-sv/StudyCompass"><img src="https://raw.githubusercontent.com/Rehan-sv/StudyCompass/main/docs/images/social-preview.jpg" alt="StudyCompass: Learn anything. Prove it." width="100%" /></a>
+      <h3>StudyCompass</h3>
+      A study companion that finds the right moment in a lecture, teaches it with visuals and checks that you understood. Front-end demo with sample data, built by a team of three.<br /><br />
+      <a href="https://rehan-sv.github.io/StudyCompass/"><b>Open the demo</b></a> · <a href="https://github.com/Rehan-sv/StudyCompass">Code</a><br />
+      <sub>JavaScript · three.js</sub>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/Rehan-sv/Syncdocs-Collaborative-Editor"><img src="https://raw.githubusercontent.com/Rehan-sv/Syncdocs-Collaborative-Editor/main/docs/home.png" alt="The SyncDocs home page" width="100%" /></a>
+      <h3>SyncDocs</h3>
+      Draw UML diagrams, write documents and edit code together, live. Built by a team of three.<br /><br />
+      <a href="https://rehan-sv.github.io/Syncdocs-Collaborative-Editor/"><b>See the tour</b></a> · <a href="https://github.com/Rehan-sv/Syncdocs-Collaborative-Editor">Code</a><br />
+      <sub>React · TypeScript · Node.js · Socket.IO · PostgreSQL</sub>
+    </td>
   </tr>
 </table>
+
+| Also worth a look | |
+|---|---|
+| **[NetTrace](https://github.com/Rehan-sv/NetTrace-IP-Network-Intelligence-Dashboard)** | Look up an IP address or domain: location, network owner and an explained risk score |
+| **[Smart walking stick](https://github.com/Rehan-sv/Smart-blind-assistant-walking-stick)** | ESP32 stick that beeps faster near obstacles and sends an SOS on Telegram |
+| **[CODE_SPACE](https://github.com/Rehan-sv/CODE_SPACE)** | My coursework: algorithms, Python, Java, C and embedded projects |
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
@@ -78,11 +106,11 @@ I'm a Computer Science and Engineering student at Amrita Vishwa Vidyapeetham. Mo
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rehan-sv&show_icons=true&rank_icon=github&bg_color=35,000000,0B1A2A&title_color=7DD3FC&text_color=E0F2FE&icon_color=38BDF8&ring_color=7DD3FC&border_color=1E293B" alt="Rehan's GitHub stats" height="170" />
-  <img src="https://streak-stats.demolab.com?user=Rehan-sv&background=35,000000,0B1A2A&border=1E293B&stroke=334155&ring=7DD3FC&fire=38BDF8&currStreakNum=E0F2FE&currStreakLabel=7DD3FC&sideNums=E0F2FE&sideLabels=38BDF8&dates=38BDF8" alt="Rehan's GitHub streak" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rehan-sv&theme=github_dark" alt="Rehan's GitHub stats" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rehan-sv&theme=github_dark" alt="Top languages by repository" height="180" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rehan-sv&layout=compact&langs_count=8&bg_color=35,000000,0B1A2A&title_color=7DD3FC&text_color=E0F2FE&border_color=1E293B" alt="Most used languages" height="150" />
+  <img src="https://streak-stats.demolab.com?user=Rehan-sv&background=35,000000,0B1A2A&border=1E293B&stroke=334155&ring=7DD3FC&fire=38BDF8&currStreakNum=E0F2FE&currStreakLabel=7DD3FC&sideNums=E0F2FE&sideLabels=38BDF8&dates=38BDF8" alt="Rehan's GitHub streak" height="170" />
 </p>
 
 <p align="center">
