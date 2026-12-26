@@ -66,7 +66,7 @@ I'm a Computer Science and Engineering student at Amrita Vishwa Vidyapeetham. I 
 
 | Also worth a look | |
 |---|---|
-| **[NetTrace](https://github.com/Rehan-sv/NetTrace-IP-Network-Intelligence-Dashboard)** | Look up an IP address or domain: location, network owner and an explained risk score |
+| **[NetTrace](https://github.com/Rehan-sv/NetTrace-IP-Network-Intelligence-Dashboard)** | Look up an IP address or domain: location, network owner, TLS certificate and an explained risk score. **[Open it](https://rehan-sv.github.io/NetTrace-IP-Network-Intelligence-Dashboard/)** |
 | **[Smart walking stick](https://github.com/Rehan-sv/Smart-blind-assistant-walking-stick)** | ESP32 stick that beeps faster near obstacles and sends an SOS on Telegram |
 | **[CODE_SPACE](https://github.com/Rehan-sv/CODE_SPACE)** | My coursework: algorithms, Python, Java, C and embedded projects |
 
